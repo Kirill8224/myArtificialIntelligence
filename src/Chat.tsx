@@ -5,7 +5,6 @@ import './App.css'; // Import the centralized CSS file for styles
 
 export const Chat = () => {
   const state = useSelector((rootState: RootState) => rootState.messageState)
-
   return (
     <div className="chat-messages">
       {state.chat.map((message, index) => (
